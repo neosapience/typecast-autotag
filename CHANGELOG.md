@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14.2
+
+- Update development dependencies to address security alerts.
+
 ## 1.14.1
 
 - Update bundled multilingual number conversion from to-words 7.2.0 to 7.4.1 in the JavaScript, ESM, and browser packages.
