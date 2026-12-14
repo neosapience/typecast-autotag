@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14.3
+
+- Update development dependencies and demo tooling.
+
 ## 1.14.2
 
 - Update development dependencies to address security alerts.
